@@ -1,0 +1,191 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Bookings | Zubair Cafe</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Outfit:wght@600;700;800&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <nav class="navbar navbar-expand-lg fixed-top">
+        <div class="container">
+            <a class="navbar-brand" href="index.html">
+                <i class="fas fa-leaf text-green"></i> ZUBAIR CAFE
+            </a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse justify-content-end" id="navbarNav">
+                <ul class="navbar-nav align-items-center">
+                    <li class="nav-item"><a class="nav-link" href="index.html">Home</a></li>
+                    <li class="nav-item"><a class="nav-link" href="about.html">About</a></li>
+                    <li class="nav-item"><a class="nav-link" href="menu.html">Menu</a></li>
+                    <li class="nav-item"><a class="nav-link" href="gallery.html">Gallery</a></li>
+                    <li class="nav-item"><a class="nav-link active" href="bookings.html">Bookings</a></li>
+                    <li class="nav-item"><a class="nav-link" href="contact.html">Contact</a></li>
+                    <li class="nav-item ms-lg-2">
+                        <a href="https://wa.me/11234567890" class="btn btn-custom-green btn-sm rounded-pill">
+                            <i class="fab fa-whatsapp"></i> Order Now
+                        </a>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <header class="bg-dark text-white py-5 mt-5">
+        <div class="container text-center pt-5">
+            <h1 class="display-4 fw-bold">Book A Table or Party</h1>
+            <p class="lead text-light opacity-75">Celebrate your special moments with us. 100% Pure Veg.</p>
+        </div>
+    </header>
+
+    <section class="py-5">
+        <div class="container">
+            <div class="row justify-content-center">
+                <div class="col-lg-8">
+                    <div class="card border-0 shadow-lg rounded-4 overflow-hidden">
+                        <div class="card-header bg-green text-white p-4 text-center">
+                            <h3 class="mb-0 fw-bold">Reservation Request</h3>
+                            <p class="mb-0 small opacity-75">We will confirm your booking via Phone/WhatsApp</p>
+                        </div>
+                        <div class="card-body p-5">
+                            <form action="mailto:info@zubaircafe.com" method="post" enctype="text/plain">
+                                <div class="row g-3">
+                                    <div class="col-md-6">
+                                        <label for="name" class="form-label fw-bold">Full Name</label>
+                                        <input type="text" class="form-control" id="name" name="name" required
+                                            placeholder="Your Name">
+                                    </div>
+                                    <div class="col-md-6">
+                                        <label for="phone" class="form-label fw-bold">Phone Number</label>
+                                        <input type="tel" class="form-control" id="phone" name="phone" required
+                                            placeholder="+91..." value="">
+                                    </div>
+                                    <div class="col-md-6">
+                                        <label for="type" class="form-label fw-bold">Booking Type</label>
+                                        <select class="form-select" id="type" name="type">
+                                            <option value="Dine-in">Casual Dine-in</option>
+                                            <option value="Birthday Party">Birthday Party</option>
+                                            <option value="Anniversary">Anniversary</option>
+                                            <option value="Corporate Meeting">Meeting/Gathering</option>
+                                            <option value="Other">Other Event</option>
+                                        </select>
+                                    </div>
+                                    <div class="col-md-6">
+                                        <label for="guests" class="form-label fw-bold">Number of Guests</label>
+                                        <input type="number" class="form-control" id="guests" name="guests" min="1"
+                                            required placeholder="e.g. 4">
+                                    </div>
+                                    <div class="col-md-6">
+                                        <label for="date" class="form-label fw-bold">Date</label>
+                                        <input type="date" class="form-control" id="date" name="date" required>
+                                    </div>
+                                    <div class="col-md-6">
+                                        <label for="time" class="form-label fw-bold">Time</label>
+                                        <input type="time" class="form-control" id="time" name="time" required>
+                                    </div>
+                                    <div class="col-12">
+                                        <label for="message" class="form-label fw-bold">Special Requests</label>
+                                        <textarea class="form-control" id="message" name="message" rows="3"
+                                            placeholder="Decorations, cake, high chair, etc."></textarea>
+                                    </div>
+                                    <div class="col-12 text-center mt-4">
+                                        <button type="submit" class="btn btn-custom-red btn-lg w-100">Send Booking
+                                            Request</button>
+                                        <p class="text-muted small mt-2">First time booking? You might get a 10%
+                                            discount!</p>
+                                    </div>
+                                </div>
+                            </form>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="row mt-5 text-center">
+                <div class="col-md-4 mb-3">
+                    <div class="p-3 border rounded-3 bg-white h-100">
+                        <i class="fas fa-phone fa-2x text-green mb-2"></i>
+                        <h5>Fast Booking</h5>
+                        <p class="text-muted">Call us directly at <a href="tel:+11234567890"
+                                class="fw-bold text-dark">+1 123-456-7890</a></p>
+                    </div>
+                </div>
+                <div class="col-md-4 mb-3">
+                    <div class="p-3 border rounded-3 bg-white h-100">
+                        <i class="fab fa-whatsapp fa-2x text-success mb-2"></i>
+                        <h5>WhatsApp Us</h5>
+                        <p class="text-muted">Chat with us for instant confirmation.</p>
+                    </div>
+                </div>
+                <div class="col-md-4 mb-3">
+                    <div class="p-3 border rounded-3 bg-white h-100">
+                        <i class="fas fa-users-crown fa-2x text-warning mb-2"></i>
+                        <h5>Party Hall</h5>
+                        <p class="text-muted">AC Hall available for 50-100 guests on 1st Floor.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="text-center text-lg-start bg-dark text-white pt-5">
+        <div class="container mb-4">
+            <div class="row">
+                <div class="col-lg-4 mb-4 mb-lg-0">
+                    <h5 class="text-uppercase mb-3 fw-bold text-white"><i class="fas fa-leaf text-green me-2"></i>Zubair
+                        Point</h5>
+                    <p class="text-muted small">
+                        Pure Vegetarian Casual Dining in Zubair City. Est. Aug 2025.
+                        <br>GSTIN: 09HZVPK2351F1ZW
+                    </p>
+                    <div class="mt-3">
+                        <a href="https://facebook.com/p/zubair-cafe" class="social-icon"
+                            target="_blank"><i class="fab fa-facebook-f"></i></a>
+                        <a href="https://instagram.com/zubaircafe" class="social-icon" target="_blank"><i
+                                class="fab fa-instagram"></i></a>
+                        <a href="https://youtube.com/@zubaircafe" class="social-icon" target="_blank"><i
+                                class="fab fa-youtube"></i></a>
+                    </div>
+                </div>
+                <div class="col-lg-4 mb-4 mb-lg-0">
+                    <h5 class="text-uppercase mb-3 fw-bold text-white">Quick Links</h5>
+                    <ul class="list-unstyled">
+                        <li><a href="menu.html" class="footer-link">Full Menu</a></li>
+                        <li><a href="bookings.html" class="footer-link">Book Party Hall</a></li>
+                        <li><a href="about.html" class="footer-link">About Us</a></li>
+                        <li><a href="contact.html" class="footer-link">Contact & Location</a></li>
+                    </ul>
+                </div>
+                <div class="col-lg-4">
+                    <h5 class="text-uppercase mb-3 fw-bold text-white">Contact</h5>
+                    <ul class="list-unstyled text-muted small">
+                        <li class="mb-2"><i class="fas fa-map-marker-alt me-2"></i> 123 Zubair Street, Zubair City, DC 12345</li>
+                        <li class="mb-2"><i class="fas fa-phone me-2"></i> +1 123-456-7890</li>
+                        <li class="mb-2"><i class="fas fa-envelope me-2"></i> info@zubaircafe.com</li>
+                        <li><i class="fas fa-clock me-2"></i> Daily 10:00 AM - 10:00 PM</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+        <div class="text-center p-3" style="background-color: rgba(0, 0, 0, 0.2);">
+            <small class="text-muted">© 2026 Zubair Cafe. All rights reserved.</small>
+        </div>
+    </footer>
+
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="script.js"></script>
+</body>
+
+</html>
